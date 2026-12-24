@@ -1,0 +1,333 @@
+{
+  "name": "Oliver Grudzinski",
+  "email": "grudzinskioliver@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/grudzinskioliver/",
+  "github": "https://github.com/grudzinskio",
+  "instagram": "https://www.instagram.com/olivergrud/",
+  "resume": "/Oliver-Grudzinski-Resume.pdf",
+  "intro": {
+    "lines": [
+      "I like building things,",
+      "start to finish."
+    ],
+    "body": "I study computer science and machine learning at MSOE in Milwaukee, and I’m a data science intern at Clarios. I work on web apps, data pipelines and machine learning, and a lot of my projects mix all three."
+  },
+  "footer": "Computer science student at MSOE and data science intern at Clarios, based near Milwaukee.",
+  "summary": {
+    "lead": "B.S. Computer Science and M.S. Machine Learning student at MSOE with hands-on experience in AI/ML systems, natural language processing, computer vision, and full-stack development.",
+    "rest": "Eagle Scout and 5x hackathon award winner with experience shipping production-grade ML from data pipeline to cloud model deployment. First-author machine learning researcher with a paper under review at IEEE ISBI 2027."
+  },
+  "experience": [
+    {
+      "role": "Data Science Intern",
+      "company": "Clarios",
+      "team": "Global IT Data Science Team",
+      "location": "Glendale, WI",
+      "period": "June 2026 – Present",
+      "bullets": [
+        "Engineering Python data pipelines that ingest, preprocess, and clean live manufacturing data from global facilities, reducing ingestion latency by 95%.",
+        "Building C#-based REST APIs and Angular/TypeScript manufacturing apps for automated video inference workflows, integrating Snowflake to streamline quality inspections.",
+        "Designing and evaluating cloud and edge-based Vision Language Models (VLMs) that combine video, MES, and PLC data for automated downtime classification and root-cause analysis.",
+        "Building MLOps pipelines to containerize and deploy VLM inference on Azure with Podman, decreasing latency by 75% and supporting scalable deployment of automated visual inspection workflows.",
+        "Developing machine learning models to identify production bottlenecks and downtime drivers, supporting OEE optimization initiatives valued at $589K+ in annual margin improvement per 1% OEE gain per production line.",
+        "Collaborating in Agile Scrum teams to A/B test computer vision architectures, optimizing accuracy, latency, and infrastructure cost at a global market leader in battery manufacturing."
+      ],
+      "logo": "clarios"
+    },
+    {
+      "role": "Full Stack Software Development Intern",
+      "company": "TESCHGlobal",
+      "location": "Grafton, WI",
+      "period": "June 2025 – June 2026",
+      "bullets": [
+        "Built CoCoFlow, a Dockerized full-stack application (React 18, TypeScript, Vite, TanStack Query) with a FastAPI backend, orchestrating XSLT transforms, FHIR artifact extraction, and Python data pipelines generating millions of synthetic clinical PHI-secure records for system testing.",
+        "Engineered a RAG pipeline that translates raw XML schema (XSD) differences into structured JSON and uses a grounded LLM to generate technical change analyses.",
+        "Deployed the documentation workflow via GitHub Actions (CI/CD), cutting a 4-hour manual XSD documentation process to 5 minutes (95% faster).",
+        "Engineered serverless FHIR workflows via AWS Lambda and API Gateway to process CRD requests and SMART on FHIR authentication, validating APIs in Bruno and resolving CDS Hooks errors via the Inferno test kit to ensure CMS-0057 compliance."
+      ],
+      "logo": "teschglobal"
+    },
+    {
+      "role": "Inventory Systems Management Intern",
+      "company": "Wisconsin Stamping & Manufacturing",
+      "location": "Wisconsin",
+      "period": "June 2021 – June 2025",
+      "bullets": [
+        "Maintained 99%+ inventory accuracy through SQL analysis and ERP reconciliation."
+      ],
+      "logo": "wisconsin-stamping"
+    }
+  ],
+  "education": [
+    {
+      "degree": "M.S. Machine Learning",
+      "school": "Milwaukee School of Engineering",
+      "period": "Expected May 2028",
+      "note": "GPA 4.0/4.0",
+      "logo": "msoe"
+    },
+    {
+      "degree": "B.S. Computer Science",
+      "school": "Milwaukee School of Engineering",
+      "period": "Expected May 2027",
+      "logo": "msoe",
+      "bullets": [
+        "Active member of MSOE AI Club and Society of Software Engineers."
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "group": "Programming languages",
+      "items": "Python, Java, C++, C#, TypeScript, JavaScript, SQL, Golang, R"
+    },
+    {
+      "group": "Web, cloud and CI/CD",
+      "items": "React, Node.js, Express, FastAPI, Spring Boot, ASP.NET Core, HTML, CSS, JavaFX, Vite, TailwindCSS, Redux, AWS, Azure, GitHub Actions, Docker, Podman, Kubernetes"
+    },
+    {
+      "group": "AI, ML and data",
+      "items": "Scikit-learn, Pandas, NumPy, PyTorch, TensorFlow, LangChain, LangGraph, LLMs, Generative AI, RAG, A/B Testing, Data Preprocessing, Feature Engineering, Model Explainability, MongoDB, PostgreSQL, Snowflake, Databricks"
+    },
+    {
+      "group": "Developer tools and methods",
+      "items": "Git, GitHub, Jupyter Notebooks, VSCode, Cursor, JetBrains, GitHub Copilot, Agile (Scrum), Waterfall, MLOps/CI-CD"
+    }
+  ],
+  "involvement": [
+    {
+      "role": "Undergraduate Researcher",
+      "org": "MSOE & RPT Labworks",
+      "period": "2025 – Present"
+    },
+    {
+      "role": "Researcher",
+      "org": "MSOE AI Club (MAIC)",
+      "period": "Sep 2023 – Present"
+    },
+    {
+      "role": "Member",
+      "org": "Society of Software Engineers",
+      "period": "2024 – Present"
+    },
+    {
+      "role": "Athlete",
+      "org": "Intramural Volleyball",
+      "period": "2025 – Present"
+    },
+    {
+      "role": "Eagle Scout",
+      "org": "Scouts of America",
+      "period": "2015 – 2022",
+      "logo": "eagle-scout",
+      "bullets": [
+        "Demonstrated leadership and community service through scouting projects."
+      ]
+    }
+  ],
+  "paper": {
+    "title": "Does SPECT improve CT-based organ segmentation? A study in small-animal radiopharmaceutical therapy",
+    "authors": [
+      {
+        "name": "Oliver Grudzinski",
+        "org": "Milwaukee School of Engineering"
+      },
+      {
+        "name": "Justin Jeffery",
+        "org": "RPT Labworks"
+      },
+      {
+        "name": "Yiyang Wang",
+        "org": "Milwaukee School of Engineering"
+      }
+    ],
+    "status": "Under review at IEEE ISBI 2027",
+    "intro": {
+      "title": "My research.",
+      "body": "Since 2025 I’ve been working with RPT Labworks on AI that finds organs in mouse scans, to help measure how radioactive cancer drugs spread. I’m first author on the paper, now under review at IEEE ISBI 2027."
+    },
+    "steps": [
+      {
+        "title": "Can a second scan help AI find organs?",
+        "body": "CT shows anatomy. SPECT shows where a radioactive drug travels. I tested whether combining them helps a model outline organs in mice."
+      },
+      {
+        "title": "On clean scans, barely.",
+        "body": "CT alone already reached mean Dice scores of 0.954 and 0.933 across seven structures, where 1.0 is a perfect match. Adding SPECT brought little benefit."
+      },
+      {
+        "title": "On poor scans, it can.",
+        "body": "In the study with high kidney uptake, adding SPECT recovered 72% of the kidney accuracy lost when CT quality dropped."
+      }
+    ],
+    "summary": [
+      {
+        "heading": "The problem",
+        "text": "Radiopharmaceutical therapy treats cancer with radioactive drugs. To estimate the dose each organ absorbs, researchers first outline the organs on a CT scan. SPECT, a second type of scan, shows where the drug went. It was unclear whether giving a model both scans makes those outlines better."
+      },
+      {
+        "heading": "What I tested",
+        "text": "I compared three ways of combining CT and SPECT (early, late, and spatial attention fusion) with a strong model that used CT alone. I then made the task harder by degrading the CT and by training on fewer labeled mice."
+      },
+      {
+        "heading": "What I found",
+        "text": "On clean scans, SPECT added little. With degraded CT, attention fusion improved kidney Dice by 0.014 in the study with high kidney uptake, recovering 72% of the lost accuracy. With only one labeled mouse to learn from, it helped in that study but hurt in the one with more diffuse uptake."
+      },
+      {
+        "heading": "Why it matters",
+        "text": "SPECT may improve kidney segmentation when anatomical detail or training data are limited, depending on where the drug goes. It isn't a free upgrade, and it should be judged against a strong CT-only model."
+      }
+    ],
+    "numbers": [
+      {
+        "value": "136",
+        "label": "longitudinal lutetium-177 SPECT/CT scans"
+      },
+      {
+        "value": "28",
+        "label": "mice across two preclinical studies"
+      },
+      {
+        "value": "0.954",
+        "label": "mean Dice from CT alone in one study, and 0.933 in the other"
+      },
+      {
+        "value": "72%",
+        "label": "of lost kidney accuracy recovered on degraded CT, in the high-uptake study"
+      }
+    ]
+  },
+  "projects": [
+    {
+      "slug": "oncogrid",
+      "title": "OncoGrid AI",
+      "award": "Best Deployment, Databricks x Persistent Systems Hackathon",
+      "featured": true,
+      "alt": "OncoGrid map of the United States with a heatmap of high-risk cancer cohorts and existing oncology centers",
+      "short": "Maps cancer risk and care gaps across 83K+ census tracts.",
+      "summary": "Built an end-to-end data science platform on Databricks using Delta Lake, MLflow, and Unity Catalog to combine forecasting, classification, and geospatial analytics across 83K+ census tracts.",
+      "bullets": [
+        "Developed time series forecasting models (Auto-ARIMA, Prophet) to predict 5-year state-level cancer incidence trends.",
+        "Trained a serverless Gradient Boosting classifier (AUC 0.978) to identify high-risk demographic cohorts with elevated mortality-to-incidence gaps.",
+        "Architected a geospatial analytics engine using H3 indexing and Haversine distance to evaluate 83K+ census tracts against 265 oncology centers.",
+        "Deployed a GPU-accelerated spatial simulator (FastAPI, React, deck.gl) with a LangGraph and Llama 3 agent to autonomously generate evidence-backed deployment memos.",
+        "Simulated a 300-site rollout achieving 2.9× improvement (192%) over baseline and predicting 2,850 early detections."
+      ],
+      "tech": "Python, Databricks, Delta Lake, MLflow, Prophet, LangGraph, FastAPI, React, deck.gl",
+      "code": "https://github.com/grudzinskio/OncoGrid"
+    },
+    {
+      "slug": "cpa-research",
+      "title": "CPA Agentic Research System",
+      "award": "1st Place, Juno Hackathon (Team of 3)",
+      "featured": true,
+      "alt": "Oliver and two teammates presenting the Agentic Deep Research System on stage at MSOE",
+      "short": "Turns 3–5 hours of tax analysis into about 4 minutes.",
+      "summary": "Built LLM-powered agentic research system via LangChain and PydanticAI to automate tax analysis, reducing CPA research time by 80%.",
+      "bullets": [
+        "Engineered a document ingestion pipeline using PyMuPDF to extract and encode multimodal PDF data for LLM processing.",
+        "Designed LangGraph-based state machine workflows to decompose complex tax queries into structured sub-tasks, reducing 3–5 hour analyses to ~4 minutes (95% faster).",
+        "Implemented an iterative agent loop to generate structured reports, identify missed tax credits, and deliver actionable optimization insights."
+      ],
+      "tech": "Python, LangChain, LangGraph, PydanticAI, PyMuPDF",
+      "code": "https://github.com/grudzinskio/CPA-AI_Agentic-Deep-Research",
+      "demo": "https://drive.google.com/file/d/1lfyOCU-jMAndwzvOGJP_BmlPMejIH8OS/view?usp=sharing"
+    },
+    {
+      "slug": "radiology-summaries",
+      "title": "Hack 4 Health NLP System",
+      "award": "3rd Place, Medical College of Wisconsin Hackathon",
+      "featured": true,
+      "alt": "Review screen showing a radiologist's report beside the patient-friendly summary",
+      "short": "Turns radiology reports into summaries patients can understand.",
+      "summary": "Built a clinical NLP pipeline using LangGraph, scispaCy, and OpenAI API to convert radiology reports into patient-friendly summaries with minimal hallucinated findings.",
+      "bullets": [
+        "Architected LangGraph StateGraph orchestration (extract → RAG → summarize → validate → refine) with scispaCy, medspaCy, and UMLS entity linking for clinical NER.",
+        "Eliminated hallucinations and false reassurance via textstat readability scoring, rapidfuzz fidelity checks, and custom safety validation rules.",
+        "Preserved clinical entity and measurement accuracy through sentence-to-source provenance mapping with explainability cues.",
+        "Deployed HITL Next.js dashboard enabling radiologist approve/edit/reject workflow, ensuring clinical safety before patient release."
+      ],
+      "tech": "Python, LangGraph, scispaCy, medspaCy, OpenAI API, FastAPI, Next.js",
+      "code": "https://github.com/grudzinskio/radiology_patient_summarizer"
+    },
+    {
+      "slug": "energy-optimizer",
+      "title": "Equipment Energy Optimizer (MARL)",
+      "award": "2nd Place, Xorbix Hackathon",
+      "featured": true,
+      "alt": "Diagram of machine agents sharing state, actions and rewards on a production line",
+      "short": "Schedules factory machines around solar output and off-peak power.",
+      "summary": "Built multi-agent reinforcement learning system using PPO on Databricks to autonomously optimize manufacturing energy scheduling, projecting 25% cost reduction.",
+      "bullets": [
+        "Designed MARL environment treating individual machines as independent PPO-trained agents competing across energy and production constraints.",
+        "Autonomously shifted equipment load to high-solar and off-peak windows, projecting 25% reduction in overall energy costs.",
+        "Maintained >99% job completion rate through coordinated multi-agent scheduling across simulated factory environments.",
+        "Deployed end-to-end on Databricks with real-time solar and energy pricing signal integration, earning 2nd place among multi-state competitors."
+      ],
+      "tech": "Python, PPO, multi-agent reinforcement learning, Databricks",
+      "code": "https://github.com/grudzinskio/FactoryReset"
+    },
+    {
+      "slug": "visual-qa",
+      "title": "Autonomous Visual QA Assistant",
+      "alt": "Jar lids with boxes marking each one as intact or damaged",
+      "short": "Spots damaged products and decides whether to rework them.",
+      "summary": "Built a computer vision pipeline that automates quality control in manufacturing, combining YOLOv8 for defect detection, MobileNetV2 for classification, and a multimodal LLM for analysis.",
+      "bullets": [
+        "Reached 99.97% detection accuracy, with projected annual savings of $96K through automated rework decisions."
+      ],
+      "tech": "Python, YOLOv8, MobileNetV2, multimodal LLM",
+      "code": "https://github.com/grudzinskio/FactoryReset"
+    },
+    {
+      "slug": "photosynthesizers",
+      "title": "Photosynthesizers",
+      "award": "HacksGiving 2025",
+      "alt": "Photosynthesizers home screen showing the Tropical, Desert and Show domes",
+      "short": "Identifies plants for visitors at the Milwaukee Domes.",
+      "summary": "Built a mobile-first web app for the Milwaukee Domes conservatory that identifies plants and assesses their health.",
+      "bullets": [
+        "Used BioCLIP to classify plants and GPT-4 to assess their health.",
+        "Added multi-language support and crowd-sourced monitoring.",
+        "Built the full stack with React, TypeScript, FastAPI, and Supabase."
+      ],
+      "tech": "React, TypeScript, FastAPI, Python, BioCLIP, GPT-4, Supabase",
+      "code": "https://github.com/grudzinskio/photosynthesizers"
+    },
+    {
+      "slug": "xsd-documentation",
+      "title": "Automated XML Schema Documentation",
+      "alt": "Cover page of a generated XML schema analysis report comparing two versions",
+      "short": "Cuts a 4-hour documentation process to 5 minutes.",
+      "summary": "Engineered a RAG pipeline that translates raw XML schema (XSD) differences into structured JSON and uses a grounded LLM to generate technical change analyses.",
+      "bullets": [
+        "Deployed the documentation workflow via GitHub Actions (CI/CD), cutting a 4-hour manual XSD documentation process to 5 minutes (95% faster)."
+      ],
+      "tech": "Python, RAG, GitHub Actions"
+    },
+    {
+      "slug": "diabetes-prediction",
+      "title": "Diabetes Prediction Pipeline",
+      "alt": "Notebook showing a decision tree and the features ranked by importance",
+      "short": "Predicts diabetes risk with an interpretable model.",
+      "summary": "Built a machine learning pipeline that predicts diabetes risk with a Random Forest classifier, with an emphasis on model interpretability.",
+      "bullets": [
+        "Covered data preprocessing, feature engineering, and statistical validation."
+      ],
+      "tech": "Python, Scikit-learn",
+      "code": "https://github.com/grudzinskio/DiabetesPrediction"
+    },
+    {
+      "slug": "wordle",
+      "title": "Wordle Game Engine",
+      "alt": "Wordle game board with a solved word and an on-screen keyboard",
+      "short": "A Wordle game with an admin dashboard and saved data.",
+      "summary": "Built a Wordle game in Java with an administrative dashboard, persistent SQL storage, and a test suite.",
+      "bullets": [
+        "Developed with Scrum, using a modular design that makes it easy to extend."
+      ],
+      "tech": "Java, SQL",
+      "code": "https://github.com/grudzinskio/WordleGame"
+    }
+  ]
+}

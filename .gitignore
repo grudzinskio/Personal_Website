@@ -28,3 +28,10 @@ example_code
 *.njsproj
 *.sln
 *.sw?
+
+# Local source documents: the served resume lives in public/
+/*.pdf
+*.lnk
+
+# Full camera original. The cropped copy is raw-assets/headshot.jpg
+/headshot.JPG
