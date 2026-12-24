@@ -1,0 +1,11 @@
+{
+  // Settings for AWS Amplify. See DEPLOYMENT.md.
+  "name": "personal-website",
+  "deploy": {
+    "install": "npm ci",
+    "build": "npm run build",
+    "output_directory": "dist"
+  },
+  // React Router handles paths such as /about, so they all load the same page.
+  "spa_fallback": "/index.html"
+}

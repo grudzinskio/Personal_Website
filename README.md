@@ -2,7 +2,7 @@
 
 My portfolio: experience, projects and machine learning research.
 
-Built with React, Vite, Tailwind CSS and GSAP. Hosted as a static site on AWS (S3 and CloudFront).
+Built with React, Vite, Tailwind CSS and GSAP. Hosted on AWS Amplify.
 
 ## Run it
 
@@ -22,11 +22,7 @@ Requires Node 20 or newer. The local site runs at http://localhost:5173.
 
 ## Deploy it
 
-```bash
-npm run build
-```
-
-Upload everything in `dist/` to the S3 bucket, then invalidate `/*` in CloudFront.
+Merging to `main` deploys to the live site automatically. See [DEPLOYMENT.md](DEPLOYMENT.md).
 
 Contributor and AI agent rules are in [AGENTS.md](AGENTS.md).
 
