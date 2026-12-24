@@ -1,7 +1,8 @@
 # Agent guide
 
 Personal portfolio of Oliver Grudzinski, live at https://olivergrudzinski.com.
-Vite, React 19, React Router, Tailwind 4 and GSAP. Static build hosted on S3 behind CloudFront.
+Vite, React 19, React Router, Tailwind 4 and GSAP. Static build hosted on AWS Amplify.
+Merging to `main` puts it live. Read `DEPLOYMENT.md` before anything that touches deploys, AWS or new file types.
 
 Read this whole file before changing anything. When you learn something the hard way, add it to
 "Lessons learned" in the same commit.
@@ -163,10 +164,9 @@ Before calling visual work done, build it and look at real screenshots at 360, 7
 - An `IntersectionObserver` can report several changes in one call. Read the last entry, not the first.
 - Letter fall distance used to be based on total page height, so editing any section changed the hero.
   Keep it based on the viewport.
-- The host returns `index.html` with status 200 for missing files. A broken link looks fine until you
-  check its content type. This hid a resume download that was serving HTML.
-- CloudFront caches for up to a year. Every deploy needs an invalidation, and replacing a file that was
-  cached wrongly is safest under a new name.
+- The old host returned `index.html` with status 200 for file types missing from a rewrite rule. That broke every
+  AVIF image and the resume on the live site while everything worked locally. Check the preview before merging
+  and the live site after, by content type and not only status code. See `DEPLOYMENT.md`.
 - Commits are GPG signed. If signing hangs or fails, the key is locked: ask Oliver to unlock it. Do not
   skip signing without permission.
 - `#c1460a` is the lightest orange that passes contrast on the fog background.
