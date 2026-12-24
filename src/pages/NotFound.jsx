@@ -1,66 +1,15 @@
-import { motion } from "framer-motion";
-import { Link } from "react-router-dom";
-import { Home, ArrowLeft } from "lucide-react";
-import { Background } from "../components/ui/Background";
-import { Navbar } from "../components/ui/Navbar";
+import { Link } from 'react-router-dom';
+import { useTitle } from '../lib/useTitle';
 
-export const NotFound = () => {
-    return (
-        <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            exit={{ opacity: 0 }}
-            transition={{ duration: 0.4 }}
-            className="min-h-screen text-foreground overflow-x-hidden flex flex-col"
-        >
-            <Background />
-            <Navbar />
-
-            <main className="flex-1 flex items-center justify-center px-4">
-                <div className="glass-readable max-w-2xl rounded-lg p-8 text-center sm:p-10">
-                    <motion.div
-                        initial={{ scale: 0.8, opacity: 0 }}
-                        animate={{ scale: 1, opacity: 1 }}
-                        transition={{ duration: 0.5 }}
-                        className="mb-8"
-                    >
-                        <h1 className="text-9xl md:text-[12rem] font-bold text-gradient-warm mb-4">
-                            404
-                        </h1>
-                        <h2 className="section-title-compact mb-4">
-                            Page Not Found
-                        </h2>
-                        <p className="text-lg text-muted-foreground mb-8">
-                            The page you're looking for doesn't exist or has been moved.
-                        </p>
-                    </motion.div>
-
-                    <motion.div
-                        initial={{ y: 20, opacity: 0 }}
-                        animate={{ y: 0, opacity: 1 }}
-                        transition={{ duration: 0.5, delay: 0.2 }}
-                        className="flex flex-col sm:flex-row gap-4 justify-center"
-                    >
-                        <Link
-                            to="/"
-                            className="cosmic-button inline-flex items-center justify-center gap-2 group"
-                        >
-                            <Home className="w-5 h-5" />
-                            Go Home
-                        </Link>
-
-                        <button
-                            onClick={() => window.history.back()}
-                            className="button-glass inline-flex items-center justify-center gap-2 group"
-                        >
-                            <ArrowLeft className="w-5 h-5 group-hover:-translate-x-1 transition-transform" />
-                            Go Back
-                        </button>
-                    </motion.div>
-                </div>
-            </main>
-        </motion.div>
-    );
-};
-
-export default NotFound;
+export function NotFound() {
+  useTitle('Page not found');
+  return (
+    <div className="wrap page min-h-[70svh]">
+      <h1 className="page-title">This page doesn’t exist.</h1>
+      <p className="page-intro">The link may be old or mistyped.</p>
+      <Link to="/" viewTransition className="link mt-6">
+        Go to the homepage
+      </Link>
+    </div>
+  );
+}

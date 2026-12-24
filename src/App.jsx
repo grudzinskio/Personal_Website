@@ -1,57 +1,36 @@
-import { BrowserRouter, Route, Routes, useLocation } from "react-router-dom"
-import { lazy, Suspense, useEffect } from "react"
-import { AnimatePresence } from "framer-motion"
-import { scrollToPosition, getLenis } from "./utils/animations/smoothScroll"
+import { Navigate, RouterProvider, createBrowserRouter } from 'react-router-dom';
+import { Layout } from './components/Layout';
+import { Home } from './pages/Home';
+import { whenIdle } from './lib/scrub';
+import { NotFound } from './pages/NotFound';
 
-const Home = lazy(() => import("./pages/Home"));
-const About = lazy(() => import("./pages/About"));
-const Projects = lazy(() => import("./pages/Projects"));
-const CocoProject = lazy(() => import("./pages/CocoProject"));
-const Contact = lazy(() => import("./pages/Contact"));
-const NotFound = lazy(() => import("./pages/NotFound"));
+// The homepage ships first; the other pages load once the browser is idle.
+const pages = {
+  About: () => import('./pages/About'),
+  Project: () => import('./pages/Project'),
+  Projects: () => import('./pages/Projects'),
+  Research: () => import('./pages/Research'),
+};
+const lazy = (name) => () => pages[name]().then((module) => ({ Component: module[name] }));
+whenIdle(() => Object.values(pages).forEach((load) => load()));
 
-function ScrollToTop() {
-  const location = useLocation();
+const router = createBrowserRouter([
+  {
+    element: <Layout />,
+    hydrateFallbackElement: <></>,
+    children: [
+      { index: true, element: <Home /> },
+      { path: 'projects', lazy: lazy('Projects') },
+      { path: 'projects/coco', element: <Navigate to="/projects" replace /> },
+      { path: 'projects/:slug', lazy: lazy('Project') },
+      { path: 'research', lazy: lazy('Research') },
+      { path: 'about', lazy: lazy('About') },
+      { path: 'contact', element: <Navigate to="/#contact" replace /> },
+      { path: '*', element: <NotFound /> },
+    ],
+  },
+]);
 
-  useEffect(() => {
-    // Use Lenis for smooth scroll to top on route change
-    const lenis = getLenis();
-    if (lenis) {
-      scrollToPosition(0, { immediate: true });
-    } else {
-      window.scrollTo(0, 0);
-    }
-  }, [location.pathname]);
-
-  return null;
+export default function App() {
+  return <RouterProvider router={router} />;
 }
-
-function AnimatedRoutes() {
-  const location = useLocation();
-
-  return (
-    <AnimatePresence mode="wait">
-      <Suspense fallback={null}>
-        <Routes location={location} key={location.pathname}>
-          <Route index element={<Home />} />
-          <Route path="/about" element={<About />} />
-          <Route path="/projects" element={<Projects />} />
-          <Route path="/projects/coco" element={<CocoProject />} />
-          <Route path="/contact" element={<Contact />} />
-          <Route path="*" element={<NotFound />} />
-        </Routes>
-      </Suspense>
-    </AnimatePresence>
-  );
-}
-
-function App() {
-  return (
-    <BrowserRouter>
-      <ScrollToTop />
-      <AnimatedRoutes />
-    </BrowserRouter>
-  )
-}
-
-export default App

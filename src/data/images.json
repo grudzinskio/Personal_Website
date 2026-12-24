@@ -1,0 +1,137 @@
+{
+  "blob-1": {
+    "width": 830,
+    "height": 819,
+    "widths": [
+      320,
+      440,
+      640,
+      830
+    ]
+  },
+  "blob-2": {
+    "width": 799,
+    "height": 806,
+    "widths": [
+      240,
+      320,
+      640
+    ]
+  },
+  "blob-3": {
+    "width": 914,
+    "height": 699,
+    "widths": [
+      240,
+      480
+    ]
+  },
+  "cpa-research": {
+    "width": 2048,
+    "height": 1443,
+    "widths": [
+      480,
+      800,
+      1280,
+      1920
+    ]
+  },
+  "diabetes-prediction": {
+    "width": 1096,
+    "height": 778,
+    "widths": [
+      480,
+      800,
+      1096
+    ]
+  },
+  "energy-optimizer": {
+    "width": 627,
+    "height": 395,
+    "widths": [
+      480,
+      627
+    ]
+  },
+  "headshot": {
+    "width": 1600,
+    "height": 2000,
+    "widths": [
+      300,
+      560,
+      800,
+      1200
+    ]
+  },
+  "oncogrid": {
+    "width": 1280,
+    "height": 639,
+    "widths": [
+      480,
+      800,
+      1280
+    ]
+  },
+  "photosynthesizers": {
+    "width": 1030,
+    "height": 481,
+    "widths": [
+      480,
+      800,
+      1030
+    ]
+  },
+  "radiology-summaries": {
+    "width": 2607,
+    "height": 1683,
+    "widths": [
+      480,
+      800,
+      1280,
+      1920
+    ]
+  },
+  "scan": {
+    "width": 1684,
+    "height": 2528,
+    "widths": [
+      480,
+      800,
+      1200
+    ]
+  },
+  "scan-gray": {
+    "width": 1684,
+    "height": 2528,
+    "widths": [
+      480,
+      800,
+      1200
+    ]
+  },
+  "visual-qa": {
+    "width": 670,
+    "height": 547,
+    "widths": [
+      480,
+      670
+    ]
+  },
+  "wordle": {
+    "width": 868,
+    "height": 964,
+    "widths": [
+      480,
+      800,
+      868
+    ]
+  },
+  "xsd-documentation": {
+    "width": 694,
+    "height": 492,
+    "widths": [
+      480,
+      694
+    ]
+  }
+}
